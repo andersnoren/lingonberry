@@ -6,7 +6,7 @@
 [![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
 [![WordPress 4.4+](https://img.shields.io/badge/WordPress-4.4%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
 [![PHP 5.6+](https://img.shields.io/badge/PHP-5.6%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
-[![Demo](https://img.shields.io/badge/demo-lingonberry.andersnoren.se-1f1f1f)](https://lingonberry.andersnoren.se)
+[![Demo](https://img.shields.io/badge/demo-WordPress.org_preview-1f1f1f)](https://wordpress.org/themes/lingonberry/preview/)
 [![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=lingonberry)
 
 A clean, simple and responsive theme for bloggers. Features responsive design, retina ready assets, custom styling for all post formats, custom page templates, Block Editor support, custom accent color, and editor styles.
@@ -34,4 +34,4 @@ Do you want to support the continued development of Lingonberry? You can send me
 
 ## Resources
 - [About Lingonberry](https://andersnoren.se/teman/lingonberry-wordpress-theme/)
-- [Lingonberry demo site](https://lingonberry.andersnoren.se)
+- [Lingonberry preview on WordPress.org](https://wordpress.org/themes/lingonberry/preview/)
